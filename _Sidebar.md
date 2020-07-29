@@ -47,6 +47,5 @@
 * [Overview](https://github.com/DeimosC2/DeimosC2/wiki/Frontend-Overview)
 
 ## Misc
-* Building DeimosC2 from Source
 * [Opening an Issue](https://github.com/DeimosC2/DeimosC2/wiki/Opening-an-Issue)
 * Contributing
