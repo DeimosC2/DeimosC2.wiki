@@ -23,7 +23,7 @@
 * [Starting a Listener](https://github.com/DeimosC2/DeimosC2/wiki/Starting-a-Listener)
 * [Listener Menu](https://github.com/DeimosC2/DeimosC2/wiki/Listener-Menu)
 * [Agent Menu](https://github.com/DeimosC2/DeimosC2/wiki/Agent-Menu)
-* Loot Menu
+* [Loot Menu](https://github.com/DeimosC2/DeimosC2/wiki/Loot-Menu)
 * Archiving / Endgame
 
 ## DeimosC2 Agents
