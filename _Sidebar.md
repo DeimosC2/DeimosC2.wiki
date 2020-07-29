@@ -22,15 +22,14 @@
 * [API Examples](https://github.com/DeimosC2/DeimosC2/wiki/API-Examples)
 * [Starting a Listener](https://github.com/DeimosC2/DeimosC2/wiki/Starting-a-Listener)
 * [Listener Menu](https://github.com/DeimosC2/DeimosC2/wiki/Listener-Menu)
-* Agent Menu
+* [Agent Menu](https://github.com/DeimosC2/DeimosC2/wiki/Agent-Menu)
 * Loot Menu
 * Archiving / Endgame
 
 ## DeimosC2 Agents
-* Agent Page Breakdown
+* Agent Creation
+* Agent Obfuscation
 * [Agent Terminal CLI](https://github.com/DeimosC2/DeimosC2/wiki/Agent-Terminal-Commands)
-* Agent FileBrowser
-* Agent Loot/Loot Files
 
 ## Modules
 * Using Modules
