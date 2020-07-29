@@ -48,4 +48,4 @@
 
 ## Misc
 * [Opening an Issue](https://github.com/DeimosC2/DeimosC2/wiki/Opening-an-Issue)
-* Contributing
+* [Contributing](https://github.com/DeimosC2/DeimosC2/wiki/Contributing)
