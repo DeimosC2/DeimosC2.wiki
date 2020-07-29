@@ -5,7 +5,7 @@
 
 ## Starting
 * [Server Prerequisites](https://github.com/DeimosC2/DeimosC2/wiki/Server-Prerequisites)
-* Grabbing Compiled Version
+* [Grabbing Compiled Version](https://github.com/DeimosC2/DeimosC2/releases)
 * Compiling from Source
 * [Starting the C2 Server](https://github.com/DeimosC2/DeimosC2/wiki/Getting-Started)
 
