@@ -24,7 +24,7 @@
 * [Listener Menu](https://github.com/DeimosC2/DeimosC2/wiki/Listener-Menu)
 * [Agent Menu](https://github.com/DeimosC2/DeimosC2/wiki/Agent-Menu)
 * [Loot Menu](https://github.com/DeimosC2/DeimosC2/wiki/Loot-Menu)
-* Archiving / Endgame
+* [Archiving / Endgame](https://github.com/DeimosC2/DeimosC2/wiki/Archiving---Endgame)
 
 ## DeimosC2 Agents
 * Agent Creation
