@@ -1,7 +1,7 @@
 ## Main
 * [Home](https://github.com/DeimosC2/DeimosC2/wiki)
 * F&Q
-* Blog Posts, Talks, and Appearances
+* [Blog Posts, Talks, and Appearances](https://github.com/DeimosC2/DeimosC2/wiki/Blog-Posts,-Talks,-and-Appearances)
 
 ## Starting
 * [Server Prerequisites](https://github.com/DeimosC2/DeimosC2/wiki/Server-Prerequisites)
